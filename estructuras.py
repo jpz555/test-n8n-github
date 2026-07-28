@@ -1,4 +1,5 @@
 mensajes = ["hola", "como estas", "bueno", "este"]
 
 for m in mensajes: 
-    print(m)
+    if len(m) > 5:
+        print("Código aprobado")
